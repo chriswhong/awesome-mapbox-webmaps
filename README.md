@@ -30,6 +30,7 @@
 
 - [3D Inca Trail Tour](https://incatrail.vacations/3dtour/): Navigate through the stops along the Inca Trail on a 3D map.
 - [TravelMap](https://clem.travelmap.net/global-map): Visualize travel itineraries on an interactive map.
+- [HostelGym](https://hostelgym.com/): Interactive 3D Mapbox GL JS atlas pairing 388 hostels with 150 24/7 Anytime Fitness clubs and street-grid walking routes across 22 Asia-Pacific cities.
 
 ## Retail
 
